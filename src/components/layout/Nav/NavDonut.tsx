@@ -62,10 +62,13 @@ export default function NavDonut({ active }: { active: boolean }) {
       }
       const word = document.querySelector<HTMLElement>('[data-site-wordmark]')
       if (!h || !word) return
-      const b = c.getBoundingClientRect(), w = word.getBoundingClientRect()
+      // The glyphs, not the link's box: the rotated SVG sits a few px lower than
+      // the 12 × 32 box, and laying the strip on the box made the wordmark jump
+      // down when the canvas handed over to the real one.
+      const b = c.getBoundingClientRect(), w = (word.querySelector('svg') ?? word).getBoundingClientRect()
       const W = root.clientWidth
       const k = Math.min(1, Math.max(0, m))
-      h.setMorph(k, w.left + WORD_W / 2 - b.left, w.top - b.top, WORD_W, WORD_LEN)
+      h.setMorph(k, w.left + w.width / 2 - b.left, w.top - b.top, w.width || WORD_W, w.height || WORD_LEN)
       // The ring closes a little lower, tipped towards the viewer until it settles.
       const d = W <= 768 ? DOCK_W_SMALL : DOCK_W
       h.setPlace(W - pageMargin(W) - d / 2 - b.left, dockY(W) - b.top, d, (1 - k) * 0.9, (1 - k) * 0.5, 1)
