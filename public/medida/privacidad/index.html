@@ -1,11 +1,15 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-ES">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Política de privacidad — Medida</title>
-<meta name="description" content="Política de privacidad de Medida. Medida no recoge, almacena ni transmite ningún dato personal.">
+<meta name="description" content="Medida no recoge ni transmite ningún dato personal: sin cuenta, sin servidores, sin analítica. Lo que apuntas se guarda solo en tu iPhone.">
 <meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.juancfresno.com/medida/privacidad">
+<link rel="alternate" hreflang="es-ES" href="https://www.juancfresno.com/medida/privacidad">
+<link rel="alternate" hreflang="en" href="https://www.juancfresno.com/medida/privacy">
+<link rel="alternate" hreflang="x-default" href="https://www.juancfresno.com/medida/privacidad">
 <style>
   @font-face {
     font-family: 'Doto';
@@ -320,12 +324,37 @@
       flex-wrap: wrap;
     }
   }
+
+  .masthead { justify-content: space-between; }
+  .brand { display: flex; align-items: center; gap: 13px; }
+  .lang {
+    font-family: 'Geist Mono', monospace; font-weight: 500; font-size: 12px;
+    letter-spacing: 0.96px; color: rgba(20, 20, 20, 0.5);
+  }
+  .lang a, .lang span { color: inherit; text-decoration: none; padding: 6px 2px; }
+  .lang a:hover, .lang a:focus-visible { color: #141414; text-decoration: underline; }
+  .lang .on { color: #141414; }
+  .section .body a { color: #141414; text-underline-offset: 3px; }
+  .section .body p { margin: 0 0 12px; }
+  .section .body p:last-child { margin-bottom: 0; }
+  .section .body ol { margin: 0 0 12px; padding-left: 22px; }
+  .section .body li { margin: 0 0 8px; }
+  .section .body li:last-child { margin-bottom: 0; }
+  .section .body strong { font-weight: 500; color: #141414; }
+  .lead a { color: #141414; text-underline-offset: 3px; }
+  .todo {
+    background: #141414; color: #f4f2ea; padding: 1px 6px;
+    font-weight: 500; letter-spacing: 0.4px;
+  }
+  .credits a { color: inherit; text-decoration: none; }
+  .credits a:hover, .credits a:focus-visible { text-decoration: underline; }
 </style>
 </head>
 <body>
 <div class="page">
 
   <header class="masthead">
+    <div class="brand">
     <div class="app-icon" aria-hidden="true">
       <svg viewBox="0 0 25.125 25.125" fill="none" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
         <path d="M2.53125 0H22.5938V2.53125H2.53125V0ZM2.53125 22.5938H22.5938V25.125H2.53125V22.5938ZM0 2.53125H2.53125V22.5938H0V2.53125ZM22.5938 2.53125H25.125V22.5938H22.5938V2.53125ZM6.29297 11.3086H18.832V13.8164H6.29297V11.3086Z" fill="#F4F2EA"/>
@@ -333,42 +362,55 @@
       </svg>
     </div>
     <p class="wordmark">medida</p>
+    </div>
+    <nav class="lang" aria-label="Idioma"><span class="on" aria-current="true">ES</span> / <a href="/medida/privacy" hreflang="en" lang="en">EN</a></nav>
   </header>
 
   <div class="intro">
     <h1>Política de privacidad</h1>
-    <p class="lead">Medida no recoge, almacena ni transmite ningún dato personal. Todos tus datos viven en tu dispositivo. <br>Sin cuentas, sin servidores, sin analítica.</p>
+    <p class="lead">Medida no recoge ni transmite ningún dato personal. Lo que apuntas se guarda solo en tu iPhone.<br>Sin cuentas, sin servidores, sin analítica.</p>
   </div>
 
   <div class="sections">
     <div class="divider"></div>
     <div class="section">
       <p class="label">01 — DATOS</p>
-      <p class="body">Todos los datos que introduces (gastos, categorías, presupuestos, cuentas) se guardan exclusivamente en tu dispositivo, usando el almacenamiento local de iOS. Nunca salen de él.</p>
+      <div class="body"><p>Todo lo que apuntas (gastos, categorías, presupuestos, gastos fijos, suscripciones y métodos de pago) se guarda solo en tu iPhone, en el almacenamiento local de la app. El widget lee esos mismos datos dentro del iPhone. Nunca salen de él hacia Medida ni hacia nadie.</p><p>Si tienes activada la copia de seguridad del iPhone (en iCloud o en tu ordenador), esa copia incluye los datos de Medida, como los del resto de tus apps. La hace y la guarda Apple con tu cuenta; Medida no tiene acceso a ella.</p></div>
     </div>
-
     <div class="divider"></div>
     <div class="section">
       <p class="label">02 — SIN CUENTAS</p>
-      <p class="body">Medida no requiere registro, email ni identificación de ningún tipo. No existe ningún perfil tuyo en ningún servidor porque no hay servidores.</p>
+      <div class="body"><p>Medida no pide registro, email ni identificación de ningún tipo. No hay un perfil tuyo en ningún servidor, porque Medida no tiene servidores.</p></div>
     </div>
-
     <div class="divider"></div>
     <div class="section">
       <p class="label">03 — SIN TERCEROS</p>
-      <p class="body">La app no integra SDKs de analítica, publicidad ni seguimiento. No se comparte información con terceros porque no se recoge información.</p>
+      <div class="body"><p>La app no integra SDKs de analítica, publicidad ni seguimiento, y no comparte información con terceros: no recoge ninguna.</p></div>
     </div>
-
     <div class="divider"></div>
     <div class="section">
-      <p class="label">04 — EXPORTACIÓN</p>
-      <p class="body">Puedes exportar tus datos en CSV en cualquier momento desde Ajustes. El archivo se genera en tu dispositivo y tú decides qué hacer con él.</p>
+      <p class="label">04 — GASTOS DETECTADOS</p>
+      <div class="body"><p>Si creas la automatización de Atajos con Wallet, cada pago con tu iPhone pasa a Medida el importe, el comercio y el nombre de la tarjeta. Medida los guarda en tu iPhone como pendientes hasta que los aceptas. Nada sale del teléfono. Es opcional: sin esa automatización, Medida no recibe ningún pago.</p></div>
     </div>
-
     <div class="divider"></div>
     <div class="section">
-      <p class="label">05 — CONTACTO</p>
-      <p class="body">Para cualquier duda sobre esta política: hello@juancfresno.com</p>
+      <p class="label">05 — NOTIFICACIONES</p>
+      <div class="body"><p>Los avisos (recordatorio diario, cobro de un gasto fijo, pago detectado) son notificaciones locales: las crea el propio iPhone, no un servidor. Son opcionales y se activan o desactivan en Ajustes.</p></div>
+    </div>
+    <div class="divider"></div>
+    <div class="section">
+      <p class="label">06 — PRUEBA Y COMPRA</p>
+      <div class="body"><p>Medida se descarga gratis, con una prueba de 14 días, y después se desbloquea con una compra única, «Medida completa». No es una suscripción.</p><p>El pago lo gestiona Apple a través del App Store. Medida no recibe tus datos de pago ni tu identidad. La app solo consulta en el iPhone, con StoreKit (el sistema de compras de Apple), si tienes la prueba o la compra activa, y guarda una copia de ese estado en el iPhone para responder antes. No hay ningún servidor de Medida en medio.</p></div>
+    </div>
+    <div class="divider"></div>
+    <div class="section">
+      <p class="label">07 — EXPORTAR Y BORRAR</p>
+      <div class="body"><p>Puedes exportar tus datos en CSV cuando quieras, desde Ajustes → Copia de seguridad → Exportar datos. El archivo se genera en tu iPhone y tú decides qué hacer con él.</p><p>Al borrar la app se borran sus datos, porque solo están en tu iPhone. Si quieres conservarlos, exporta el CSV antes.</p></div>
+    </div>
+    <div class="divider"></div>
+    <div class="section">
+      <p class="label">08 — CONTACTO</p>
+      <div class="body"><p>Para cualquier duda sobre esta política: <a href="mailto:hello@juancfresno.com">hello@juancfresno.com</a>. Ayuda con la app: <a href="/medida/soporte">soporte de Medida</a>.</p></div>
     </div>
   </div>
 
@@ -442,9 +484,9 @@
     </div>
     <div class="vline"></div>
     <div class="credits">
-      <p><strong>Medida 1.0 - </strong><span class="regular">ÚLTIMA ACTUALIZACIÓN · JUL 2026</span></p>
-      <p>Hecho por juanc. fresno</p>
-      <p>www.juancfresno.com</p>
+      <p><strong>Medida 1.0 - </strong><span class="regular">ÚLTIMA ACTUALIZACIÓN · 30 NOV 2026</span></p>
+      <p><a href="/medida/privacidad">Privacidad</a> · <a href="/medida/soporte">Soporte</a> · Hecho por juanc. fresno</p>
+      <p><a href="https://www.juancfresno.com">www.juancfresno.com</a></p>
     </div>
   </footer>
 

@@ -42,6 +42,9 @@ const nextConfig: NextConfig = {
   async rewrites() {
     return [
       { source: '/medida/privacidad', destination: '/medida/privacidad/index.html' },
+      { source: '/medida/privacy', destination: '/medida/privacy/index.html' },
+      { source: '/medida/soporte', destination: '/medida/soporte/index.html' },
+      { source: '/medida/support', destination: '/medida/support/index.html' },
       { source: '/glyf/privacy', destination: '/glyf/privacy/index.html' },
     ]
   },
