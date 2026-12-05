@@ -156,3 +156,7 @@ Since 2 Nov 2026 it is served at **https://fds.juancfresno.com** behind a passwo
 - DNS: `fds` CNAME → `987eb5c3be8f14af.vercel-dns-017.com` (same target as `www`) at cdmon (juancfresno.com nameservers).
 
 `vercel.json` disables CDN caching for `/FDS/*` so updates show up immediately.
+
+## Fresno bridges (Notion)
+
+This repo is part of Fresno Studio (see `../../../CLAUDE.md` when the whole workspace is open). When a session here ends with commits, add one row to the Notion database **📒 Bitácora** (`collection://42810047-8a3e-813b-b243-000bc205fea7`: Qué se hizo, Fecha, Proyecto, Responsable, Commits, Para Juan, Estado, Sesión). Code work requested by the claude.ai directors arrives in **📥 Encargos** (`collection://42910047-8a3e-81e7-bf56-000b60fc6606`), rows with Para = «💻 Desarrollo (Code)»: set «En curso» when you take one and «Para revisar» with the link in Entrega when done. The Panel is retired: never register anything there.
